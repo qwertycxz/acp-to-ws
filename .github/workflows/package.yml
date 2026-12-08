@@ -11,7 +11,7 @@ jobs:
       - run: npm ci
       - run: npm run build
       - run: npm version from-git --no-git-tag-version
-      - uses: awalsh128/cache-apt-pkgs-action@54581a8d1a80cd2e5c3a14980b06d1d12531a9a0
+      - uses: awalsh128/cache-apt-pkgs-action@e229f87d784465340debff6031d8a0debd72b2ee
         with:
           packages: pandoc
       - run: npm run man
