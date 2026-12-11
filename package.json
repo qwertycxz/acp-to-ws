@@ -6,7 +6,7 @@
 	},
 	"bugs": "https://github.com/qwertycxz/acp-to-ws/issues",
 	"dependencies": {
-		"@agentclientprotocol/sdk": "^2.12.1",
+		"@agentclientprotocol/sdk": "^2.13.0",
 		"ws": "^8.23.1"
 	},
 	"description": "Redirect ACP to WebSocket",
